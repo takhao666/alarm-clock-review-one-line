@@ -8,8 +8,8 @@ directory ($MAKEFUN_OUTPUT_DIR, default /output).
 import os
 
 LINE = (
-    "★★☆☆☆ Wakes me like a fire alarm with a grudge, then lets me "
-    "snooze nine minutes closer to unemployment."
+    "★★☆☆☆ Wakes me like a fire alarm with a grudge, then sells me "
+    "nine-minute snoozes until I'm late for the job it woke me for."
 )
 
 
